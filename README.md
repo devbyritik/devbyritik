@@ -11,7 +11,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Developing+Cross-Platform+Mobile+Apps;Designing+Offline-First+Applications;Engineering+Backend+%26+Cloud+Systems;Deploying+Applications+to+the+Cloud" alt="Typing SVG" />
 
 <p>
-  <a href="https://www.linkedin.com/in/ritik-kamwal-9968b4250/"><img src="https://img.shields.io/badge/LinkedIn-Ritik%20Kamwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ritik-kamwal"><img src="https://img.shields.io/badge/LinkedIn-Ritik%20Kamwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:ritikkamwal797@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/devbyritik"><img src="https://img.shields.io/badge/GitHub-devbyritik-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://wa.me/917988287878"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
@@ -247,7 +247,7 @@ I'm always happy to connect with developers, talk about interesting projects and
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/ritik-kamwal-9968b4250/"><img src="https://img.shields.io/badge/LinkedIn-Ritik%20Kamwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ritik-kamwal"><img src="https://img.shields.io/badge/LinkedIn-Ritik%20Kamwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:ritikkamwal797@gmail.com"><img src="https://img.shields.io/badge/Email-ritikkamwal797%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://wa.me/917988287878"><img src="https://img.shields.io/badge/WhatsApp-Chat%20with%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://github.com/devbyritik"><img src="https://img.shields.io/badge/GitHub-devbyritik-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
