@@ -1,6 +1,12 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Ritik Kamwal</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00C9A7,100:00DBDE&height=220&section=header&text=Ritik%20Kamwal&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Full%20Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=17" width="100%" />
+<h3 align="center">Software Engineer &nbsp;|&nbsp; Full-Stack & Mobile Developer &nbsp;|&nbsp; DevOps & Cloud</h3>
+
+<p align="center">
+  <code>💻 Build</code> &nbsp;→&nbsp; <code>🧪 Test</code> &nbsp;→&nbsp; <code>🐳 Containerize</code> &nbsp;→&nbsp; <code>🚀 Deploy</code> &nbsp;→&nbsp; <code>☁️ Scale</code>
+</p>
+
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Developing+Cross-Platform+Mobile+Apps;Designing+Offline-First+Applications;Engineering+Backend+%26+Cloud+Systems;Deploying+Applications+to+the+Cloud" alt="Typing SVG" />
 
@@ -35,7 +41,7 @@ const ritik = {
   mobile: ["React Native", "Flutter"],
   databases: ["PostgreSQL", "MongoDB", "Firebase", "SQLite"],
   devops: ["Docker", "Kubernetes", "CI/CD", "Cloud Deployment"],
-  currentFocus: "Offline-first apps with seamless data sync",
+  currentFocus: ["DevOps", "Deployments", "Hosting", "Cloud Infrastructure"],
 };
 ```
 
@@ -224,9 +230,11 @@ I take applications **beyond development into production**:
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=devbyritik&theme=tokyonight" />
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=devbyritik&theme=tokyonight&utcOffset=5.5" />
 
+<sub>🕒 Commit times are shown in <b>IST (Indian Standard Time, UTC +5:30)</b> · New Delhi, India 🇮🇳</sub>
+
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=devbyritik&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=devbyritik&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" />
 
 </div>
 
@@ -251,7 +259,5 @@ I'm always happy to connect with developers, talk about interesting projects and
 ### 💻 Build. Innovate. Deploy. Repeat. 🚀
 
 ⭐ Thanks for visiting! Feel free to explore my repositories and connect with me.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00DBDE,50:00C9A7,100:090979&height=120&section=footer" width="100%" />
 
 </div>
