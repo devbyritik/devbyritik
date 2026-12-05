@@ -20,7 +20,7 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=devbyritik&label=Profile%20Views&color=00C9A7&style=flat-square" />
   <img src="https://img.shields.io/github/followers/devbyritik?label=Followers&style=flat-square&color=0e75b6" />
-  <img src="https://img.shields.io/badge/📍%20Location-Gurugram%2C%20India-blueviolet?style=flat-square" />
+  <img src="https://img.shields.io/badge/📍%20Location-Chhatarpur%2C%20India-blueviolet?style=flat-square" />
 </p>
 
 </div>
@@ -36,7 +36,7 @@ I work across the **full development lifecycle**: responsive frontend interfaces
 ```typescript
 const ritik = {
   role: "Software Engineer",
-  location: "Gurugram, Haryana, India",
+  location: "Chhatarpur, Delhi, India",
   languages: ["TypeScript", "JavaScript", "Java", "Dart"],
   web: ["React.js", "Next.js", "Node.js", "Express.js", "Tailwind CSS"],
   mobile: ["React Native", "Flutter"],
@@ -254,7 +254,7 @@ I'm always happy to connect with developers, talk about interesting projects and
 
 <br/><br/>
 
-📍 **Gurugram, Haryana, India**
+📍 **Chhatarpur, Delhi, India**
 
 <br/>
 
